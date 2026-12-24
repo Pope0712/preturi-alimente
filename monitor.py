@@ -6,7 +6,9 @@ o cerere pe rând, pauză între cereri, cache, User-Agent care ne identifică, 
 import hashlib
 import json
 import os
+import ssl
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -15,6 +17,10 @@ UA = "PreturiAlimente/1.0 (date deschise; o extragere pe zi)"
 HERE = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(HERE, "cache")
 PAUSE = 0.8
+# Serverul trimite alt certificat intermediar decât cel care i-a semnat certificatul. Windows îl găsește
+# singur, Linux nu, așa că îl aducem noi. Verificarea rămâne completă, până la autoritățile sistemului.
+TLS = ssl.create_default_context()
+TLS.load_verify_locations(os.path.join(HERE, "certificat_intermediar.pem"))
 _last = [0.0]
 
 
@@ -36,7 +42,7 @@ def get(path, params=None, max_age_h=20, cache=True):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     for attempt in range(3):
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=60, context=TLS) as r:
                 data = json.loads(r.read().decode("utf-8") or "{}")
             break
         except urllib.error.HTTPError as e:
