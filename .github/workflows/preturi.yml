@@ -1,0 +1,49 @@
+# În fiecare dimineață: ia prețurile de azi, le potrivește cu ingredientele și publică preturi.json.
+# Dacă datele de azi ies proaste, match.py se oprește cu codul 2 și rămâne fișierul de ieri.
+name: Prețuri
+
+on:
+  schedule:
+    - cron: "20 5 * * *" # 07:20 iarna, 08:20 vara, ora României
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preturi
+  cancel-in-progress: false
+
+jobs:
+  preturi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # ultima zi bună pe categorie (plasa de siguranță din fetch.py), păstrată de la o zi la alta
+      - uses: actions/cache@v6
+        with:
+          path: raw/ultim_bun
+          key: ultim-bun-${{ github.run_id }}
+          restore-keys: ultim-bun-
+
+      - name: Prețurile de azi
+        env:
+          PRETURI_IESIRE: preturi.json
+        run: |
+          python -X utf8 fetch.py
+          python -X utf8 match.py
+
+      - name: Publicare
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add preturi.json
+          git diff --cached --quiet && echo "Nicio schimbare" && exit 0
+          git commit -m "Prețuri $(date +%F)"
+          git push

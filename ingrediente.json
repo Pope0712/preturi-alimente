@@ -1,0 +1,3208 @@
+{
+ "ingrediente": [
+  {
+   "id": "pui_piept",
+   "nume": "piept de pui",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     113,
+     117,
+     121
+    ],
+    "inc": [
+     [
+      "piept",
+      "muschiulet",
+      "fileu",
+      "file"
+     ]
+    ],
+    "exc": [
+     "marinat",
+     "pane",
+     "afumat",
+     "snitel",
+     "crispy",
+     "cordon",
+     "nugget",
+     "cu os",
+     "frigarui",
+     "condiment",
+     "bio",
+     "pui fericit",
+     "gratar",
+     "kebab",
+     "rulada",
+     "cascaval",
+     "aripi",
+     "pulp",
+     "tocat",
+     "copt",
+     "fiert",
+     "gatit",
+     "shaorma",
+     "curcan",
+     "rata",
+     "gasca",
+     "ficat",
+     "pipote",
+     "inimi",
+     "spate",
+     "gaturi",
+     "sunca",
+     "pastrama",
+     "parizer",
+     "crud",
+     "feliat subtire"
+    ],
+    "lei_kg": [
+     18,
+     70
+    ]
+   }
+  },
+  {
+   "id": "pui_pulpe",
+   "nume": "pulpe de pui dezosate",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     113,
+     117,
+     121
+    ],
+    "inc": [
+     [
+      "pulp"
+     ],
+     [
+      "dez"
+     ]
+    ],
+    "exc": [
+     "marinat",
+     "pane",
+     "afumat",
+     "condiment",
+     "bio",
+     "pui fericit",
+     "gratar",
+     "kebab",
+     "frigarui",
+     "cu piele",
+     "piele",
+     "inferioar",
+     "curcan",
+     "rata"
+    ],
+    "lei_kg": [
+     14,
+     60
+    ]
+   }
+  },
+  {
+   "id": "pui_tocat",
+   "nume": "carne tocată de pui",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     113,
+     116,
+     117,
+     121
+    ],
+    "inc": [
+     [
+      "toca"
+     ],
+     [
+      "pui"
+     ]
+    ],
+    "exc": [
+     "curcan",
+     "porc",
+     "vita",
+     "mici",
+     "chiftel",
+     "condiment",
+     "bio",
+     "pui fericit",
+     "porumb"
+    ],
+    "lei_kg": [
+     12,
+     50
+    ]
+   }
+  },
+  {
+   "id": "curcan_tocat",
+   "nume": "carne tocată de curcan",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     113,
+     116,
+     117,
+     121
+    ],
+    "inc": [
+     [
+      "toca"
+     ],
+     [
+      "curcan"
+     ]
+    ],
+    "exc": [
+     "porc",
+     "vita",
+     "mici",
+     "chiftel",
+     "condiment",
+     "bio"
+    ],
+    "lei_kg": [
+     15,
+     60
+    ]
+   }
+  },
+  {
+   "id": "curcan_piept",
+   "nume": "piept de curcan",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     113,
+     116,
+     117,
+     121
+    ],
+    "inc": [
+     [
+      "piept",
+      "muschiulet",
+      "fileu",
+      "file",
+      "escalop"
+     ],
+     [
+      "curcan"
+     ]
+    ],
+    "exc": [
+     "afumat",
+     "marinat",
+     "pane",
+     "feliat",
+     "sunca",
+     "condiment",
+     "bio",
+     "rulada",
+     "tocat"
+    ],
+    "lei_kg": [
+     20,
+     80
+    ]
+   }
+  },
+  {
+   "id": "vita_tocata",
+   "nume": "carne tocată de vită",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     115,
+     116,
+     119
+    ],
+    "inc": [
+     [
+      "toca"
+     ],
+     [
+      "vita"
+     ]
+    ],
+    "exc": [
+     "porc",
+     "pui",
+     "mix",
+     "amestec",
+     "mici",
+     "burger",
+     "chiftel",
+     "condiment",
+     "bio",
+     "wagyu",
+     "angus",
+     "black"
+    ],
+    "lei_kg": [
+     25,
+     90
+    ]
+   }
+  },
+  {
+   "id": "tocata_mixta",
+   "nume": "carne tocată mixtă (porc și vită)",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     114,
+     115,
+     116,
+     118,
+     119
+    ],
+    "inc": [
+     [
+      "toca"
+     ],
+     [
+      "mix",
+      "amestec",
+      "porc"
+     ]
+    ],
+    "exc": [
+     "pui",
+     "curcan",
+     "mici",
+     "burger",
+     "chiftel",
+     "condiment",
+     "bio"
+    ],
+    "lei_kg": [
+     15,
+     60
+    ]
+   }
+  },
+  {
+   "id": "porc_muschi",
+   "nume": "mușchi de porc",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     114,
+     118
+    ],
+    "inc": [
+     [
+      "muschi",
+      "cotlet"
+     ],
+     [
+      "porc"
+     ]
+    ],
+    "exc": [
+     "afumat",
+     "marinat",
+     "condiment",
+     "file",
+     "muschiulet",
+     "bio",
+     "cu os",
+     "rulada",
+     "pane",
+     "uscat",
+     "tiganesc",
+     "file",
+     "fiert"
+    ],
+    "lei_kg": [
+     15,
+     70
+    ]
+   }
+  },
+  {
+   "id": "ou",
+   "nume": "ouă",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "bucata": 50,
+   "randament": 1.0,
+   "potrivire": {
+    "cats": [
+     182,
+     183
+    ],
+    "inc": [
+     [
+      "oua",
+      "ou "
+     ]
+    ],
+    "exc": [
+     "prepelit",
+     "fiert",
+     "praf",
+     "lichid",
+     "ciocolat",
+     "kinder",
+     "pasca",
+     "rata",
+     "bio",
+     "omega",
+     "luteina",
+     "gaini fericite",
+     "eco",
+     "vopsit",
+     "decor"
+    ],
+    "per_buc": true,
+    "lei_buc": [
+     0.4,
+     2.0
+    ]
+   }
+  },
+  {
+   "id": "ton",
+   "nume": "ton în suc propriu (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "randament": 0.72,
+   "potrivire": {
+    "cats": [
+     177,
+     175
+    ],
+    "q": [
+     "ton"
+    ],
+    "inc": [
+     [
+      "ton"
+     ]
+    ],
+    "exc": [
+     "couscous",
+     "sal.",
+     "ulei",
+     "salata",
+     "pate",
+     "crema",
+     "legume",
+     "mexican",
+     "sos",
+     "cu porumb",
+     "fasole",
+     "pasta",
+     "file de ton ro",
+     "steak",
+     "proaspat",
+     "carpaccio",
+     "maioneza",
+     "ardei",
+     "tonic",
+     "icre"
+    ],
+    "lei_kg": [
+     20,
+     120
+    ]
+   }
+  },
+  {
+   "id": "somon",
+   "nume": "file de somon",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     153,
+     156
+    ],
+    "inc": [
+     [
+      "somon"
+     ]
+    ],
+    "exc": [
+     "afumat",
+     "marinat",
+     "pate",
+     "salata",
+     "pane",
+     "burger",
+     "carpaccio",
+     "sushi",
+     "crema",
+     "icre",
+     "sos",
+     "file de pastrav",
+     "conserva",
+     "pastrav",
+     "fingers",
+     "batoane",
+     "degete",
+     "eviscerat",
+     "intreg"
+    ],
+    "lei_kg": [
+     35,
+     160
+    ]
+   }
+  },
+  {
+   "id": "peste_alb",
+   "nume": "file de pește alb (cod, merluciu)",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     156,
+     153
+    ],
+    "inc": [
+     [
+      "file",
+      "fileu",
+      "trunchi"
+     ],
+     [
+      "cod",
+      "merluciu",
+      "hake",
+      "pollock",
+      "polac",
+      "alaska",
+      "pangasius",
+      "lus",
+      "eglefin"
+     ]
+    ],
+    "exc": [
+     "pane",
+     "crispy",
+     "batoane",
+     "sos",
+     "gratinat",
+     "file de pastrav",
+     "afumat",
+     "marinat",
+     "cu legume",
+     "burger"
+    ],
+    "lei_kg": [
+     15,
+     90
+    ]
+   }
+  },
+  {
+   "id": "sunca_curcan",
+   "nume": "piept de curcan feliat (șuncă)",
+   "raion": "carne_peste",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     152,
+     147
+    ],
+    "inc": [
+     [
+      "curcan"
+     ],
+     [
+      "piept",
+      "sunca",
+      "file"
+     ]
+    ],
+    "exc": [
+     "cascaval",
+     "crenvurst",
+     "parizer",
+     "salam",
+     "pate",
+     "rulada cu",
+     "carnati",
+     "kaiser"
+    ],
+    "lei_kg": [
+     25,
+     120
+    ],
+    "suspect_jos": 0.25
+   }
+  },
+  {
+   "id": "branza_vaci",
+   "nume": "brânză de vaci",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     135,
+     141,
+     136
+    ],
+    "inc": [
+     [
+      "branza",
+      "branzica"
+     ],
+     [
+      "vaci"
+     ]
+    ],
+    "exc": [
+     "protein",
+     "desert",
+     "fructe",
+     "stafide",
+     "vanilie",
+     "ciocolat",
+     "capsun",
+     "smantana",
+     "cu verdeturi",
+     "ardei",
+     "telemea",
+     "afumat",
+     "maturat",
+     "lapte de capra",
+     "bivolit",
+     "oaie",
+     "burduf",
+     "coji",
+     "cottage",
+     "bio",
+     "topit",
+     "spec",
+     "veget",
+     "crema de branza"
+    ],
+    "lei_kg": [
+     10,
+     50
+    ]
+   }
+  },
+  {
+   "id": "branza_prot",
+   "nume": "brânză proaspătă proteică",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     135,
+     141,
+     136
+    ],
+    "inc": [
+     [
+      "protein",
+      "cottage",
+      "quark",
+      "skyr"
+     ],
+     [
+      "branza",
+      "branzica",
+      "cottage",
+      "quark",
+      "crema"
+     ]
+    ],
+    "exc": [
+     "desert",
+     "fructe",
+     "vanilie",
+     "ciocolat",
+     "capsun",
+     "batoane",
+     "de baut",
+     "budinca",
+     "iaurt",
+     "topit",
+     "spec",
+     "veget",
+     "crema de branza"
+    ],
+    "lei_kg": [
+     15,
+     70
+    ]
+   }
+  },
+  {
+   "id": "iaurt_natur",
+   "nume": "iaurt natural",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     136
+    ],
+    "inc": [
+     [
+      "iaurt"
+     ],
+     [
+      "iaurt",
+      "yogurt",
+      "yoghurt"
+     ]
+    ],
+    "exc": [
+     "grec",
+     "fructe",
+     "vanilie",
+     "de baut",
+     "kefir",
+     "capsun",
+     "cereale",
+     "desert",
+     "protein",
+     "skyr",
+     "bifidus",
+     "copii",
+     "cirese",
+     "piersic",
+     "caise",
+     "visine",
+     "ciocolat",
+     "miere",
+     "cocos",
+     "mango",
+     "lamaie",
+     "zmeura",
+     "afine",
+     "pere",
+     "mere",
+     "banan",
+     "frisca",
+     "tzatziki",
+     "multipack",
+     "lapte de capra",
+     "oaie",
+     "bivolit",
+     "fara lactoza",
+     "drink",
+     "activia",
+     "zuzu",
+     "musli",
+     "granola",
+     "10%",
+     "8%",
+     "cu ",
+     "iaurt de baut",
+     "sana",
+     "lactis",
+     "goodies",
+     "topit",
+     "spec",
+     "veget",
+     "crema de branza"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "iaurt_grecesc",
+   "nume": "iaurt grecesc",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     136
+    ],
+    "inc": [
+     [
+      "grec",
+      "greek"
+     ],
+     [
+      "iaurt",
+      "yogurt",
+      "yoghurt"
+     ]
+    ],
+    "exc": [
+     "fructe",
+     "vanilie",
+     "miere",
+     "capsun",
+     "cirese",
+     "piersic",
+     "caise",
+     "visine",
+     "ciocolat",
+     "cocos",
+     "mango",
+     "lamaie",
+     "zmeura",
+     "afine",
+     "cereale",
+     "nuci",
+     "de baut",
+     "tzatziki",
+     "sos",
+     "10%",
+     "musli",
+     "granola",
+     "topit",
+     "spec",
+     "veget",
+     "desert",
+     "crema de branza"
+    ],
+    "lei_kg": [
+     6,
+     45
+    ]
+   }
+  },
+  {
+   "id": "iaurt_prot",
+   "nume": "iaurt proteic (skyr)",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     136,
+     141
+    ],
+    "inc": [
+     [
+      "protein",
+      "proteic",
+      "skyr",
+      "yopro"
+     ],
+     [
+      "iaurt",
+      "yogurt",
+      "skyr",
+      "yopro"
+     ]
+    ],
+    "exc": [
+     "de baut",
+     "drink",
+     "budinca",
+     "batoane",
+     "shake",
+     "lapte",
+     "cereale",
+     "musli",
+     "granola",
+     "ciocolat",
+     "topit",
+     "spec",
+     "veget",
+     "desert",
+     "crema de branza",
+     "leerdammer",
+     "telemea",
+     "cascaval",
+     "branza",
+     "sana",
+     "chefir",
+     "kefir"
+    ],
+    "lei_kg": [
+     8,
+     60
+    ]
+   }
+  },
+  {
+   "id": "lapte",
+   "nume": "lapte 1,5%",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "dens": 1.03,
+   "potrivire": {
+    "cats": [
+     137
+    ],
+    "inc": [
+     [
+      "lapte"
+     ]
+    ],
+    "exc": [
+     "praf",
+     "condensat",
+     "ovaz",
+     "soia",
+     "migdal",
+     "cocos",
+     "orez",
+     "cacao",
+     "ciocolat",
+     "capsun",
+     "vanilie",
+     "banan",
+     "copii",
+     "crestere",
+     "bebe",
+     "bivolit",
+     "capra",
+     "oaie",
+     "fara lactoza",
+     "bio",
+     "frisca",
+     "batut",
+     "shake",
+     "protein",
+     "cafea",
+     "kefir",
+     "sana",
+     "de baut cu",
+     "smantana",
+     "3,8",
+     "3.8",
+     "baby",
+     "junior"
+    ],
+    "lei_kg": [
+     2.5,
+     15
+    ]
+   }
+  },
+  {
+   "id": "cascaval",
+   "nume": "cașcaval",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     135
+    ],
+    "inc": [
+     [
+      "cascaval"
+     ]
+    ],
+    "exc": [
+     "afumat",
+     "pane",
+     "rondele",
+     "chips",
+     "pizza",
+     "cu ",
+     "oaie",
+     "capra",
+     "bivolit",
+     "ras",
+     "pentru pizza",
+     "light",
+     "vegan",
+     "dalia",
+     "dobrogea premium",
+     "topit"
+    ],
+    "lei_kg": [
+     20,
+     90
+    ]
+   }
+  },
+  {
+   "id": "mozzarella",
+   "nume": "mozzarella",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     135
+    ],
+    "inc": [
+     [
+      "mozzarella"
+     ]
+    ],
+    "exc": [
+     "bivolit",
+     "burrata",
+     "afumat",
+     "pane",
+     "bete",
+     "sticks",
+     "vegan",
+     "minis",
+     "perle",
+     "ciliegine",
+     "bocconcini",
+     "rasa",
+     "cherry"
+    ],
+    "lei_kg": [
+     15,
+     80
+    ]
+   }
+  },
+  {
+   "id": "telemea",
+   "nume": "telemea de vacă",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     135
+    ],
+    "inc": [
+     [
+      "telemea",
+      "feta"
+     ]
+    ],
+    "exc": [
+     "oaie",
+     "capra",
+     "bivolit",
+     "verdeturi",
+     "ardei",
+     "maslin",
+     "rosii",
+     "light",
+     "cuburi in ulei",
+     "marinat",
+     "condiment"
+    ],
+    "lei_kg": [
+     12,
+     70
+    ]
+   }
+  },
+  {
+   "id": "smantana",
+   "nume": "smântână",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     139
+    ],
+    "inc": [
+     [
+      "smantana"
+     ]
+    ],
+    "exc": [
+     "dulce",
+     "frisca",
+     "gatit",
+     "30%",
+     "25%",
+     "35%",
+     "bio",
+     "usturoi",
+     "ierburi",
+     "sos",
+     "praf",
+     "vegetal",
+     "cu ",
+     "topit",
+     "spec",
+     "veget",
+     "desert",
+     "crema de branza"
+    ],
+    "lei_kg": [
+     6,
+     35
+    ]
+   }
+  },
+  {
+   "id": "unt",
+   "nume": "unt",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     138
+    ],
+    "inc": [
+     [
+      "unt"
+     ]
+    ],
+    "exc": [
+     "arahide",
+     "cacao",
+     "migdal",
+     "cocos",
+     "ierburi",
+     "usturoi",
+     "margarina",
+     "tartinabil",
+     "vegetal",
+     "ghee",
+     "clarifiat",
+     "bio",
+     "cu ",
+     "sare de mare",
+     "irlandez",
+     "kerrygold",
+     "lurpak",
+     "president",
+     "amestec",
+     "untar",
+     "untura",
+     "topit",
+     "branza",
+     "biscui",
+     "mix",
+     "specialit",
+     "crema",
+     "marar",
+     "pokemon",
+     "veg",
+     "copt"
+    ],
+    "lei_kg": [
+     25,
+     100
+    ]
+   }
+  },
+  {
+   "id": "ovaz",
+   "nume": "fulgi de ovăz",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     174,
+     166
+    ],
+    "inc": [
+     [
+      "ovaz"
+     ]
+    ],
+    "exc": [
+     "copii",
+     "bebe",
+     "baby",
+     "cacao",
+     "ciocolat",
+     "fructe",
+     "musli",
+     "granola",
+     "baton",
+     "bisc",
+     "lapte",
+     "bautura",
+     "tarate",
+     "faina",
+     "instant cu",
+     "porridge cu",
+     "capsun",
+     "mere",
+     "banan",
+     "afine",
+     "zmeura",
+     "miere",
+     "vanilie",
+     "scortisoara",
+     "cu "
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "orez",
+   "nume": "orez",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     160
+    ],
+    "inc": [
+     [
+      "orez"
+     ]
+    ],
+    "exc": [
+     "risotto",
+     "risott",
+     "sushi",
+     "arborio",
+     "expandat",
+     "lapte",
+     "integral",
+     "brun",
+     "salbatic",
+     "negru",
+     "rosu",
+     "bio",
+     "jasmin",
+     "parboiled cu",
+     "cu legume",
+     "mix",
+     "faina",
+     "taitei",
+     "noodle",
+     "rondele",
+     "sos",
+     "budinca",
+     "amestec",
+     "basmati si",
+     "brizura"
+    ],
+    "lei_kg": [
+     3,
+     20
+    ]
+   }
+  },
+  {
+   "id": "orez_brun",
+   "nume": "orez integral",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     160
+    ],
+    "inc": [
+     [
+      "integral",
+      "brun"
+     ]
+    ],
+    "exc": [
+     "expandat",
+     "rondele",
+     "faina",
+     "lapte",
+     "mix",
+     "salbatic",
+     "amestec",
+     "taitei",
+     "noodle"
+    ],
+    "lei_kg": [
+     5,
+     35
+    ]
+   }
+  },
+  {
+   "id": "paste",
+   "nume": "paste",
+   "raion": "panificatie",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     171,
+     173
+    ],
+    "inc": [
+     [
+      "penne",
+      "spaghet",
+      "fusilli",
+      "farfalle",
+      "tagliatelle",
+      "rigat",
+      "paste",
+      "macaroane",
+      "spirale",
+      "tortiglioni",
+      "linguine",
+      "fidea",
+      "papardelle",
+      "orecchiette",
+      "conchiglie",
+      "melcisori"
+     ]
+    ],
+    "exc": [
+     "integral",
+     "umplute",
+     "tortellini",
+     "ravioli",
+     "lasagn",
+     "proaspete",
+     "fara gluten",
+     "noodle",
+     "instant",
+     "supa",
+     "ramen",
+     "cu oua",
+     "ou ",
+     "naut",
+     "linte",
+     "mazare",
+     "spanac",
+     "orez",
+     "bio",
+     "gnocchi",
+     "copii",
+     "pesto",
+     "sos",
+     "cannelloni",
+     "cu ",
+     "tortelloni",
+     "fidea",
+     "pentru supa"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "paste_integrale",
+   "nume": "paste integrale",
+   "raion": "panificatie",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     171,
+     173
+    ],
+    "inc": [
+     [
+      "integral"
+     ],
+     [
+      "paste",
+      "spaghet",
+      "fusilli",
+      "penne",
+      "macaroan",
+      "tagliatel",
+      "farfalle",
+      "linguine",
+      "tortiglioni",
+      "rigatoni",
+      "fidea",
+      "spirale",
+      "melci"
+     ]
+    ],
+    "exc": [
+     "umplute",
+     "tortellini",
+     "ravioli",
+     "lasagn",
+     "fara gluten",
+     "noodle",
+     "instant",
+     "supa",
+     "orez",
+     "bio ",
+     "copii",
+     "sos",
+     "cu ",
+     "toast",
+     "paine",
+     "franzela",
+     "lipie",
+     "tortilla",
+     "biscuit",
+     "chifl"
+    ],
+    "lei_kg": [
+     5,
+     35
+    ]
+   }
+  },
+  {
+   "id": "cartofi",
+   "nume": "cartofi",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "randament": 0.85,
+   "potrivire": {
+    "cats": [
+     143,
+     144
+    ],
+    "inc": [
+     [
+      "cartof"
+     ]
+    ],
+    "exc": [
+     "dulc",
+     "batat",
+     "pai",
+     "prajit",
+     "congel",
+     "chips",
+     "piure",
+     "wedges",
+     "noi",
+     "baby",
+     "bio",
+     "ras",
+     "salata",
+     "rosii",
+     "mov",
+     "aripi",
+     "dauphin",
+     "rosti"
+    ],
+    "lei_kg": [
+     0.8,
+     10
+    ]
+   }
+  },
+  {
+   "id": "cartofi_dulci",
+   "nume": "cartofi dulci",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "randament": 0.85,
+   "potrivire": {
+    "cats": [
+     143,
+     144,
+     145
+    ],
+    "inc": [
+     [
+      "cartof",
+      "batat"
+     ],
+     [
+      "dulc",
+      "batat"
+     ]
+    ],
+    "exc": [
+     "chips",
+     "prajit",
+     "piure",
+     "bio"
+    ],
+    "lei_kg": [
+     3,
+     30
+    ]
+   }
+  },
+  {
+   "id": "malai",
+   "nume": "mălai",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     159,
+     160,
+     161,
+     166,
+     174
+    ],
+    "inc": [
+     [
+      "malai"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "copii",
+     "bebe",
+     "expandat",
+     "snack",
+     "pufuleti",
+     "aluat",
+     "mamaliga gata",
+     "cu "
+    ],
+    "lei_kg": [
+     2,
+     15
+    ]
+   }
+  },
+  {
+   "id": "paine_integrala",
+   "nume": "pâine integrală feliată",
+   "raion": "panificatie",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     168,
+     169,
+     167,
+     173
+    ],
+    "inc": [
+     [
+      "paine",
+      "toast",
+      "feliat"
+     ],
+     [
+      "integral",
+      "graham",
+      "secara",
+      "cereale",
+      "multicereale",
+      "tarate"
+     ]
+    ],
+    "exc": [
+     "fara gluten",
+     "chifl",
+     "burger",
+     "hot dog",
+     "lipie",
+     "tortilla",
+     "crostin",
+     "pesmet",
+     "covrig",
+     "baghet",
+     "bio",
+     "dulce",
+     "stafide",
+     "brioche",
+     "sandvis",
+     "wasa",
+     "crackers",
+     "biscuit",
+     "felii crocante"
+    ],
+    "lei_kg": [
+     5,
+     40
+    ]
+   }
+  },
+  {
+   "id": "paine",
+   "nume": "pâine albă feliată",
+   "raion": "panificatie",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     168,
+     167,
+     169
+    ],
+    "inc": [
+     [
+      "paine",
+      "toast",
+      "franzel"
+     ]
+    ],
+    "exc": [
+     "integral",
+     "graham",
+     "secara",
+     "cereale",
+     "fara gluten",
+     "chifl",
+     "burger",
+     "hot dog",
+     "lipie",
+     "tortilla",
+     "crostin",
+     "pesmet",
+     "covrig",
+     "bio",
+     "dulce",
+     "stafide",
+     "brioche",
+     "sandvis",
+     "seminte",
+     "cartofi",
+     "maia",
+     "artizanal",
+     "tarate",
+     "felii crocante",
+     "baton"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "lipii",
+   "nume": "lipii (tortilla)",
+   "raion": "panificatie",
+   "perisabil": true,
+   "bucata": 62,
+   "potrivire": {
+    "cats": [
+     172,
+     173,
+     168,
+     169,
+     167
+    ],
+    "inc": [
+     [
+      "tortilla",
+      "wrap",
+      "lipie",
+      "lipii"
+     ]
+    ],
+    "exc": [
+     "chips",
+     "nacho",
+     "fara gluten",
+     "pita",
+     "arabeasca",
+     "naan",
+     "porumb",
+     "copii",
+     "mini"
+    ],
+    "lei_kg": [
+     6,
+     45
+    ]
+   }
+  },
+  {
+   "id": "faina",
+   "nume": "făină albă",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     159,
+     166
+    ],
+    "inc": [
+     [
+      "faina"
+     ]
+    ],
+    "exc": [
+     "integral",
+     "secara",
+     "porumb",
+     "migdal",
+     "cocos",
+     "orez",
+     "naut",
+     "fara gluten",
+     "bio",
+     "pizza",
+     "cozonac",
+     "clatite",
+     "tortilla",
+     "paine",
+     "ovaz",
+     "hrisca",
+     "spelta",
+     "malai",
+     "graham",
+     "speciala",
+     "napolitane"
+    ],
+    "lei_kg": [
+     1.5,
+     12
+    ]
+   }
+  },
+  {
+   "id": "rondele_orez",
+   "nume": "rondele de orez",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     184,
+     174,
+     160,
+     166,
+     173,
+     169
+    ],
+    "q": [
+     "rondele"
+    ],
+    "inc": [
+     [
+      "rondele",
+      "galete",
+      "expandat"
+     ],
+     [
+      "orez"
+     ]
+    ],
+    "exc": [
+     "ciocolat",
+     "iaurt",
+     "caramel",
+     "cascaval",
+     "branza",
+     "boia",
+     "smantana",
+     "copii",
+     "baby",
+     "mini",
+     "chips",
+     "dulce"
+    ],
+    "lei_kg": [
+     8,
+     80
+    ]
+   }
+  },
+  {
+   "id": "banane",
+   "nume": "banane",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 120,
+   "randament": 0.65,
+   "potrivire": {
+    "cats": [
+     132
+    ],
+    "inc": [
+     [
+      "banan"
+     ]
+    ],
+    "exc": [
+     "baby",
+     "bio",
+     "eco",
+     "rosii",
+     "uscat",
+     "chips",
+     "supracoapte",
+     "premium"
+    ],
+    "lei_kg": [
+     2.5,
+     15
+    ]
+   }
+  },
+  {
+   "id": "mere",
+   "nume": "mere",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 170,
+   "randament": 0.9,
+   "potrivire": {
+    "cats": [
+     129
+    ],
+    "inc": [
+     [
+      "mere",
+      "mar "
+     ]
+    ],
+    "exc": [
+     "bio",
+     "eco",
+     "uscat",
+     "chips",
+     "suc",
+     "piure",
+     "otet",
+     "premium",
+     "gala bio",
+     "cutie"
+    ],
+    "lei_kg": [
+     2,
+     15
+    ]
+   }
+  },
+  {
+   "id": "portocale",
+   "nume": "portocale",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 200,
+   "randament": 0.73,
+   "potrivire": {
+    "cats": [
+     133
+    ],
+    "inc": [
+     [
+      "portocal"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "suc",
+     "rosii",
+     "sanguine",
+     "dulceata",
+     "gem",
+     "confiat"
+    ],
+    "lei_kg": [
+     2.5,
+     18
+    ]
+   }
+  },
+  {
+   "id": "fructe_padure",
+   "nume": "fructe de pădure congelate",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     134,
+     145
+    ],
+    "inc": [
+     [
+      "padure",
+      "afine",
+      "zmeur",
+      "capsun",
+      "mure",
+      "berry",
+      "berries",
+      "coacaz",
+      "mix fructe",
+      "cocktail"
+     ]
+    ],
+    "exc": [
+     "iaurt",
+     "inghetata",
+     "gem",
+     "dulceata",
+     "sirop",
+     "uscat",
+     "ceai",
+     "suc",
+     "piure",
+     "smoothie",
+     "ciocolat",
+     "bio",
+     "proaspet",
+     "caserola",
+     "ciuperci",
+     "galbior",
+     "hrib",
+     "burete",
+     "bureti",
+     "ghebe"
+    ],
+    "require_cong": true,
+    "lei_kg": [
+     8,
+     70
+    ]
+   }
+  },
+  {
+   "id": "lamaie",
+   "nume": "lămâie",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 100,
+   "randament": 0.5,
+   "potrivire": {
+    "cats": [
+     133
+    ],
+    "inc": [
+     [
+      "lamai"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "suc",
+     "verde",
+     "lime",
+     "confiat",
+     "sirop"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "ulei",
+   "nume": "ulei de floarea-soarelui",
+   "raion": "camara",
+   "perisabil": false,
+   "dens": 0.92,
+   "potrivire": {
+    "cats": [
+     162,
+     163
+    ],
+    "inc": [
+     [
+      "ulei"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "presat la rece",
+     "spray",
+     "prajit",
+     "high oleic"
+    ],
+    "lei_kg": [
+     4,
+     25
+    ]
+   }
+  },
+  {
+   "id": "ulei_masline",
+   "nume": "ulei de măsline",
+   "raion": "camara",
+   "perisabil": false,
+   "dens": 0.92,
+   "potrivire": {
+    "cats": [
+     163,
+     162
+    ],
+    "inc": [
+     [
+      "masline"
+     ]
+    ],
+    "exc": [
+     "spray",
+     "trufe",
+     "ierburi",
+     "usturoi",
+     "chili",
+     "lamaie",
+     "bio",
+     "amestec"
+    ],
+    "lei_kg": [
+     20,
+     120
+    ]
+   }
+  },
+  {
+   "id": "unt_arahide",
+   "nume": "unt de arahide",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     165,
+     166,
+     184,
+     134
+    ],
+    "q": [
+     "arahide"
+    ],
+    "inc": [
+     [
+      "unt",
+      "crema"
+     ],
+     [
+      "arahide"
+     ]
+    ],
+    "exc": [
+     "ciocolat",
+     "cacao",
+     "biscuit",
+     "baton",
+     "napolitan",
+     "bomboane",
+     "praf",
+     "cocos",
+     "miere"
+    ],
+    "lei_kg": [
+     15,
+     90
+    ]
+   }
+  },
+  {
+   "id": "nuci",
+   "nume": "miez de nucă",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     134,
+     184
+    ],
+    "inc": [
+     [
+      "nuca ",
+      "nuci "
+     ]
+    ],
+    "exc": [
+     "bisc",
+     "cocos",
+     "macadamia",
+     "caju",
+     "pecan",
+     "brazil",
+     "alune",
+     "arahide",
+     "mix",
+     "amestec",
+     "ciocolat",
+     "caramel",
+     "miere",
+     "nucsoara",
+     "ulei",
+     "verde",
+     "cozonac",
+     "cu coaja",
+     "in coaja",
+     "glazur",
+     "praline",
+     "sarat",
+     "prajit",
+     "stafide",
+     "cioc",
+     "ames",
+     "turta",
+     "fructe",
+     "baton",
+     "floarea",
+     "seminte",
+     "dovleac"
+    ],
+    "lei_kg": [
+     25,
+     150
+    ],
+    "max_g": 2000
+   }
+  },
+  {
+   "id": "migdale",
+   "nume": "migdale",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     134,
+     184
+    ],
+    "inc": [
+     [
+      "migdal"
+     ]
+    ],
+    "exc": [
+     "lapte",
+     "bautura",
+     "ciocolat",
+     "faina",
+     "crema",
+     "glazur",
+     "zahar",
+     "caramel",
+     "miere",
+     "mix",
+     "amestec",
+     "felii",
+     "fulgi",
+     "pudra",
+     "pasta",
+     "biscuit",
+     "ulei",
+     "afumat",
+     "praline",
+     "coaja",
+     "bio"
+    ],
+    "lei_kg": [
+     30,
+     150
+    ],
+    "max_g": 2000
+   }
+  },
+  {
+   "id": "avocado",
+   "nume": "avocado",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 200,
+   "randament": 0.74,
+   "potrivire": {
+    "cats": [
+     134,
+     144,
+     133
+    ],
+    "inc": [
+     [
+      "avocado"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "guacamole",
+     "crema",
+     "ulei",
+     "congel",
+     "baby",
+     "mini"
+    ],
+    "lei_kg": [
+     6,
+     60
+    ],
+    "lei_buc": [
+     1.5,
+     15
+    ]
+   }
+  },
+  {
+   "id": "miere",
+   "nume": "miere",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     165,
+     166,
+     175,
+     134
+    ],
+    "q": [
+     "miere"
+    ],
+    "inc": [
+     [
+      "miere"
+     ]
+    ],
+    "exc": [
+     "bomboane",
+     "ceai",
+     "biscuit",
+     "turta",
+     "fagure",
+     "propolis",
+     "cu nuci",
+     "cu ",
+     "mustar",
+     "sos",
+     "iaurt",
+     "dulciuri",
+     "manuka",
+     "bio",
+     "lapte",
+     "praline",
+     "lip",
+     "napolitan",
+     "cereale",
+     "otet",
+     "limo",
+     "limonad",
+     "bautur",
+     "sirop"
+    ],
+    "lei_kg": [
+     12,
+     80
+    ]
+   }
+  },
+  {
+   "id": "rosii",
+   "nume": "roșii",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 150,
+   "randament": 0.95,
+   "potrivire": {
+    "cats": [
+     142,
+     144
+    ],
+    "inc": [
+     [
+      "rosii",
+      "tomate"
+     ]
+    ],
+    "exc": [
+     "carto",
+     "uscat",
+     "pasta",
+     "bulion",
+     "conserv",
+     "suc",
+     "cherry",
+     "cocktail",
+     "bio",
+     "eco",
+     "inimă",
+     "inima de bou",
+     "galben",
+     "pruna",
+     "romanesti",
+     "pe ramura",
+     "ramura",
+     "tocate",
+     "decojite",
+     "mini",
+     "kumato",
+     "cherr",
+     "datterino",
+     "zacusca"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "castraveti",
+   "nume": "castraveți",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 300,
+   "randament": 0.95,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "castrav"
+     ]
+    ],
+    "exc": [
+     "murat",
+     "cornichon",
+     "otet",
+     "salata",
+     "bio",
+     "conserv",
+     "mini",
+     "acrisor",
+     "in saramura"
+    ],
+    "lei_kg": [
+     2,
+     20
+    ],
+    "lei_buc": [
+     1.5,
+     9
+    ]
+   }
+  },
+  {
+   "id": "ceapa",
+   "nume": "ceapă",
+   "raion": "legume_fructe",
+   "perisabil": false,
+   "bucata": 110,
+   "randament": 0.9,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "ceapa"
+     ]
+    ],
+    "exc": [
+     "verde",
+     "prajit",
+     "pudra",
+     "murat",
+     "deshidrat",
+     "bio",
+     "esalota",
+     "salota",
+     "perla",
+     "arpagic",
+     "tocata",
+     "rosie dulce de"
+    ],
+    "lei_kg": [
+     1,
+     10
+    ]
+   }
+  },
+  {
+   "id": "usturoi",
+   "nume": "usturoi",
+   "raion": "legume_fructe",
+   "perisabil": false,
+   "bucata": 5,
+   "potrivire": {
+    "cats": [
+     144,
+     175
+    ],
+    "inc": [
+     [
+      "usturoi"
+     ]
+    ],
+    "exc": [
+     "granulat",
+     "pudra",
+     "pasta",
+     "sos",
+     "verde",
+     "murat",
+     "deshidrat",
+     "bio",
+     "negru",
+     "sare"
+    ],
+    "lei_kg": [
+     8,
+     60
+    ]
+   }
+  },
+  {
+   "id": "ardei_gras",
+   "nume": "ardei gras",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 150,
+   "randament": 0.82,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "ardei"
+     ]
+    ],
+    "exc": [
+     "iute",
+     "umplut",
+     "copt",
+     "conserv",
+     "chili",
+     "jalapeno",
+     "pasta",
+     "murat",
+     "bio",
+     "lung",
+     "capia",
+     "kapia",
+     "boia",
+     "zacusca",
+     "mini",
+     "snack",
+     "habanero"
+    ],
+    "lei_kg": [
+     4,
+     30
+    ]
+   }
+  },
+  {
+   "id": "morcovi",
+   "nume": "morcovi",
+   "raion": "legume_fructe",
+   "perisabil": false,
+   "bucata": 80,
+   "randament": 0.89,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "morcov"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "suc",
+     "ras",
+     "baby",
+     "mini",
+     "salata",
+     "conserv",
+     "congel",
+     "piure",
+     "julien"
+    ],
+    "lei_kg": [
+     1,
+     10
+    ]
+   }
+  },
+  {
+   "id": "varza",
+   "nume": "varză albă",
+   "raion": "legume_fructe",
+   "perisabil": false,
+   "randament": 0.85,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "varza"
+     ]
+    ],
+    "exc": [
+     "murat",
+     "rosie",
+     "chinezeasca",
+     "kale",
+     "bruxelles",
+     "salata",
+     "bio",
+     "frunze",
+     "acra",
+     "conserv",
+     "calit"
+    ],
+    "lei_kg": [
+     1,
+     10
+    ]
+   }
+  },
+  {
+   "id": "salata_verde",
+   "nume": "salată verde",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 250,
+   "randament": 0.85,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "salata",
+      "lollo",
+      "iceberg",
+      "lettuce",
+      "romana"
+     ]
+    ],
+    "exc": [
+     "varza",
+     "boeuf",
+     "orientala",
+     "cu ",
+     "sos",
+     "dressing",
+     "mix gata",
+     "conserv",
+     "vinete",
+     "icre",
+     "bio",
+     "rucola",
+     "valeriana",
+     "baby",
+     "spanac",
+     "cartofi",
+     "coleslaw",
+     "radicchio",
+     "mix pentru",
+     "bietola"
+    ],
+    "lei_kg": [
+     6,
+     40
+    ],
+    "lei_buc": [
+     1.5,
+     10
+    ]
+   }
+  },
+  {
+   "id": "spanac",
+   "nume": "spanac congelat",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     145
+    ],
+    "inc": [
+     [
+      "spanac"
+     ]
+    ],
+    "exc": [
+     "crema",
+     "smantana",
+     "sos",
+     "branza",
+     "bio",
+     "placinta",
+     "lasagn"
+    ],
+    "lei_kg": [
+     4,
+     30
+    ]
+   }
+  },
+  {
+   "id": "broccoli",
+   "nume": "broccoli congelat",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     145,
+     144
+    ],
+    "inc": [
+     [
+      "broccoli"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "conopid",
+     "mix",
+     "amestec",
+     "sos",
+     "gratinat",
+     "supa",
+     "crema",
+     "leg",
+     "germeni",
+     "cu "
+    ],
+    "lei_kg": [
+     5,
+     35
+    ]
+   }
+  },
+  {
+   "id": "conopida",
+   "nume": "conopidă",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     145,
+     144
+    ],
+    "inc": [
+     [
+      "conopid"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "broccoli",
+     "mix",
+     "amestec",
+     "sos",
+     "gratinat",
+     "supa",
+     "crema",
+     "murat",
+     "orez de"
+    ],
+    "lei_kg": [
+     3,
+     30
+    ]
+   }
+  },
+  {
+   "id": "dovlecei",
+   "nume": "dovlecei",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 250,
+   "randament": 0.95,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "dovlec"
+     ]
+    ],
+    "exc": [
+     "placinta",
+     "plăcintă",
+     "bio",
+     "seminte",
+     "copt",
+     "conserv",
+     "zacusca",
+     "spaghete",
+     "placint",
+     "hokkaido",
+     "butternut",
+     "pentru placinta",
+     "ornamental"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "ciuperci",
+   "nume": "ciuperci",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     144,
+     145,
+     177
+    ],
+    "inc": [
+     [
+      "ciuperc",
+      "champignon"
+     ]
+    ],
+    "exc": [
+     "conserv",
+     "murat",
+     "uscat",
+     "pleurotus",
+     "shiitake",
+     "portobello",
+     "pate",
+     "crema",
+     "sos",
+     "bio",
+     "mix",
+     "padure",
+     "hribi",
+     "pane",
+     "supa",
+     "zacusca",
+     "marinat",
+     "shii",
+     "take"
+    ],
+    "lei_kg": [
+     6,
+     40
+    ]
+   }
+  },
+  {
+   "id": "mazare",
+   "nume": "mazăre congelată",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     145,
+     174,
+     177
+    ],
+    "inc": [
+     [
+      "mazare"
+     ]
+    ],
+    "exc": [
+     "morcov",
+     "mix",
+     "amestec",
+     "bio",
+     "ciorba",
+     "supa",
+     "cu "
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "porumb",
+   "nume": "porumb dulce (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "randament": 0.65,
+   "potrivire": {
+    "cats": [
+     177,
+     145
+    ],
+    "q": [
+     "porumb"
+    ],
+    "inc": [
+     [
+      "porumb"
+     ]
+    ],
+    "exc": [
+     "popcorn",
+     "fulgi",
+     "malai",
+     "ulei",
+     "faina",
+     "copt",
+     "pe stiulete",
+     "stiulete",
+     "mexican",
+     "mix",
+     "cu ",
+     "baby",
+     "congel",
+     "fiert",
+     "salata",
+     "pasta",
+     "chips",
+     "pufuleti"
+    ],
+    "lei_kg": [
+     5,
+     35
+    ]
+   }
+  },
+  {
+   "id": "fasole_verde",
+   "nume": "fasole verde congelată",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     144,
+     145
+    ],
+    "inc": [
+     [
+      "fasole"
+     ],
+     [
+      "verde",
+      "pastai",
+      "galben"
+     ]
+    ],
+    "exc": [
+     "bio",
+     "mix",
+     "amestec",
+     "boabe"
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "legume_mix",
+   "nume": "mix de legume congelate",
+   "raion": "congelate",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     145
+    ],
+    "inc": [
+     [
+      "mix",
+      "amestec",
+      "mexican",
+      "ghiveci",
+      "chinezesc",
+      "wok",
+      "asiatic",
+      "primavara",
+      "legume pentru",
+      "tocana",
+      "italian",
+      "orientale",
+      "garnitura",
+      "mediteranean",
+      "taranesc"
+     ]
+    ],
+    "exc": [
+     "fructe",
+     "cartofi",
+     "orez cu",
+     "cu orez",
+     "sos",
+     "bio",
+     "supa",
+     "ciorba",
+     "smoothie",
+     "pizza",
+     "paste",
+     "carne",
+     "pui",
+     "creveti",
+     "fructe de mare"
+    ],
+    "lei_kg": [
+     4,
+     30
+    ]
+   }
+  },
+  {
+   "id": "rosii_tocate",
+   "nume": "roșii tocate (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     177,
+     166
+    ],
+    "q": [
+     "rosii",
+     "pulpa"
+    ],
+    "inc": [
+     [
+      "rosii",
+      "tomate",
+      "pulpa"
+     ],
+     [
+      "tocat",
+      "cuburi",
+      "decojit",
+      "pulpa",
+      "pasata",
+      "maruntit",
+      "zdrobit",
+      "felii"
+     ]
+    ],
+    "exc": [
+     "uscat",
+     "busuioc",
+     "ierburi",
+     "usturoi",
+     "chili",
+     "ardei",
+     "maslin",
+     "bio",
+     "sos",
+     "ketchup",
+     "supa",
+     "suc",
+     "pasta",
+     "bulion",
+     "concentrat",
+     "cherry",
+     "zacusca",
+     "fasole",
+     "cu "
+    ],
+    "lei_kg": [
+     3,
+     25
+    ]
+   }
+  },
+  {
+   "id": "pasta_tomate",
+   "nume": "pastă de tomate (bulion)",
+   "raion": "conserve",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     165,
+     166,
+     175,
+     177
+    ],
+    "q": [
+     "bulion",
+     "pasta tomate"
+    ],
+    "inc": [
+     [
+      "bulion",
+      "pasta de tomate",
+      "pasta tomate",
+      "concentrat"
+     ]
+    ],
+    "exc": [
+     "ardei",
+     "usturoi",
+     "busuioc",
+     "ierburi",
+     "chili",
+     "bio",
+     "sos",
+     "ketchup",
+     "supa",
+     "cu ",
+     "pasta de ardei"
+    ],
+    "lei_kg": [
+     4,
+     35
+    ]
+   }
+  },
+  {
+   "id": "naut",
+   "nume": "năut (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "randament": 0.6,
+   "potrivire": {
+    "cats": [
+     166,
+     177
+    ],
+    "q": [
+     "naut"
+    ],
+    "inc": [
+     [
+      "naut"
+     ]
+    ],
+    "exc": [
+     "humus",
+     "hummus",
+     "faina",
+     "paste",
+     "chips",
+     "snack",
+     "prajit",
+     "copt",
+     "curry",
+     "salata",
+     "pasta",
+     "falafel",
+     "boabe uscate",
+     "uscat",
+     "bio"
+    ],
+    "lei_kg": [
+     3,
+     30
+    ]
+   }
+  },
+  {
+   "id": "fasole_rosie",
+   "nume": "fasole roșie (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "randament": 0.6,
+   "potrivire": {
+    "cats": [
+     166,
+     177
+    ],
+    "q": [
+     "fasole rosie"
+    ],
+    "inc": [
+     [
+      "fasole"
+     ],
+     [
+      "rosi",
+      "kidney",
+      "rosie"
+     ]
+    ],
+    "exc": [
+     "iahnie",
+     "carnat",
+     "ciolan",
+     "chili",
+     "sos",
+     "cu ",
+     "mexican",
+     "uscat",
+     "bio",
+     "pasta",
+     "salata",
+     "boabe uscate"
+    ],
+    "lei_kg": [
+     3,
+     30
+    ]
+   }
+  },
+  {
+   "id": "fasole_alba",
+   "nume": "fasole albă (conservă)",
+   "raion": "conserve",
+   "perisabil": false,
+   "randament": 0.6,
+   "potrivire": {
+    "cats": [
+     166,
+     177
+    ],
+    "q": [
+     "fasole alba",
+     "fasole boabe"
+    ],
+    "inc": [
+     [
+      "fasole"
+     ],
+     [
+      "alba",
+      "boabe",
+      "cannellini",
+      "albe",
+      "pastai albe"
+     ]
+    ],
+    "exc": [
+     "iahnie",
+     "carnat",
+     "ciolan",
+     "chili",
+     "sos",
+     "cu ",
+     "mexican",
+     "verde",
+     "rosi",
+     "kidney",
+     "bio",
+     "batuta",
+     "pasta",
+     "salata",
+     "uscat",
+     "neagra",
+     "pestrit"
+    ],
+    "lei_kg": [
+     3,
+     30
+    ]
+   }
+  },
+  {
+   "id": "linte",
+   "nume": "linte",
+   "raion": "camara",
+   "perisabil": false,
+   "potrivire": {
+    "cats": [
+     144,
+     160,
+     166,
+     174,
+     177
+    ],
+    "q": [
+     "linte"
+    ],
+    "inc": [
+     [
+      "linte"
+     ]
+    ],
+    "exc": [
+     "paste",
+     "chips",
+     "snack",
+     "supa",
+     "ciorba",
+     "faina",
+     "salata",
+     "conserv",
+     "bio",
+     "gatita",
+     "cu "
+    ],
+    "lei_kg": [
+     5,
+     40
+    ]
+   }
+  },
+  {
+   "id": "tofu",
+   "nume": "tofu",
+   "raion": "lactate_oua",
+   "perisabil": true,
+   "potrivire": {
+    "cats": [
+     146,
+     141,
+     135,
+     166,
+     116
+    ],
+    "q": [
+     "tofu"
+    ],
+    "inc": [
+     [
+      "tofu"
+     ]
+    ],
+    "exc": [
+     "afumat",
+     "marinat",
+     "pane",
+     "condiment",
+     "mătase",
+     "matase",
+     "silken",
+     "bio",
+     "spread",
+     "crema"
+    ],
+    "lei_kg": [
+     10,
+     80
+    ]
+   }
+  },
+  {
+   "id": "verdeata",
+   "nume": "pătrunjel sau mărar",
+   "raion": "legume_fructe",
+   "perisabil": true,
+   "bucata": 30,
+   "potrivire": {
+    "cats": [
+     144
+    ],
+    "inc": [
+     [
+      "patrunjel",
+      "marar"
+     ]
+    ],
+    "exc": [
+     "radacina",
+     "uscat",
+     "bio",
+     "seminte",
+     "congel",
+     "pudra",
+     "condiment"
+    ],
+    "lei_kg": [
+     10,
+     120
+    ],
+    "lei_buc": [
+     0.8,
+     7
+    ]
+   }
+  },
+  {
+   "id": "sos_soia",
+   "nume": "sos de soia",
+   "raion": "camara",
+   "perisabil": false,
+   "dens": 1.1,
+   "potrivire": {
+    "cats": [
+     165,
+     166,
+     171,
+     175
+    ],
+    "q": [
+     "soia"
+    ],
+    "inc": [
+     [
+      "sos"
+     ],
+     [
+      "soia"
+     ]
+    ],
+    "exc": [
+     "dul",
+     "teriyaki",
+     "bio",
+     "fara gluten",
+     "usturoi",
+     "chili",
+     "ciuperci"
+    ],
+    "lei_kg": [
+     5,
+     70
+    ]
+   }
+  }
+ ]
+}
